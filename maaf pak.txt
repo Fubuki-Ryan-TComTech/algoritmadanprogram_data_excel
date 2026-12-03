@@ -1,0 +1,6 @@
+maaf pak untuk rangking saya make alternatif karena office saya 2019 jadi untuk function filter yang
+=IF(F2="Layak",RANK(K2,FILTER($K$2:$K$6,$F$2:$F$6="Layak")),"") 
+seperti itu tidak bisa digunakan di office 2019 karena tidak tersedia
+
+sebagai alternatif saya menggunakan ini pak di office 2019
+=IF(F2="Layak"; COUNTIFS($F$2:$F$6; "Layak"; $K$2:$K$6;">"&K2)+1; "")
